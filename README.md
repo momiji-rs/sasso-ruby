@@ -135,8 +135,8 @@ may sit ahead of the crate within a minor — `Sasso::CORE_VERSION` reads the
 version out of the linked binary and is the authority on what is loaded.
 
 ```ruby
-Sasso::VERSION       # => "0.14.0"  the gem
-Sasso::CORE_VERSION  # => "0.14.0"  the compiler actually linked in
+Sasso::VERSION       # => "0.23.2"  the gem
+Sasso::CORE_VERSION  # => "0.23.2"  the compiler actually linked in
 ```
 
 ### Errors

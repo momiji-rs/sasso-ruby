@@ -9,6 +9,20 @@ the gem independently of the crate.
 
 ## [Unreleased]
 
+## [0.23.2] - 2026-12-15
+
+### Changed
+
+- Adopt [sasso 0.23.2](https://github.com/momiji-rs/sasso/blob/v0.23.2/CHANGELOG.md)
+  from 0.21.0. The Ruby API is unchanged. The compiler uses less memory
+  for syntax trees and avoids extra allocations for `@include` content.
+- Review stylesheets that use `@extend` across media queries. The compiler
+  now rejects additional invalid extensions and resolves empty style rules
+  as extension targets.
+- Deep recursion now raises a compilation error when the compiler reaches
+  its stack limit. Module loading and map destructuring also include fixes
+  from the 0.22 series.
+
 ## [0.21.0] - 2026-10-30
 
 _Adopts core `sasso` 0.21.0, nine core releases at once (0.15.0 through 0.21.0)._
